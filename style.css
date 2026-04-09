@@ -1,0 +1,36 @@
+:root {
+  --background-color: #121212; /* Color de fondo general */
+  --card-background: #1e1e1e; /* Color de fondo de la tarjeta */
+  --text-primary: #ffffff; /* Color de texto principal */
+  --text-secondary: #aaaaaa; /* Color de texto secundario */
+  --accent-blue: #00bcd4; /* Azul neón para bordes y acentos */
+  --accent-purple: #9c27b0; /* Púrpura neón para bordes y acentos */
+  --verified-green: #4caf50; /* Verde para el check de verificado */
+  --follow-button-bg: #9c27b0; /* Fondo del botón Seguir */
+  --follow-button-text: #ffffff; /* Texto del botón Seguir */
+  --border-radius-card: 20px; /* Radio de borde de la tarjeta */
+  --border-radius-image: 15px; /* Radio de borde de la imagen */
+  --border-radius-button: 10px; /* Radio de borde del botón Seguir */
+  --border-width-image: 2px; /* Ancho de borde de la imagen */
+}
+
+body {
+  background-color: var(--background-color);
+  font-family: 'Inter', sans-serif; /* Usando la fuente Inter o similar */
+  color: var(--text-primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background: linear-gradient(135deg, #094447 0%, #480f69 100%);
+  border-radius: var(--border-radius-card);
+  width: 400px; /* Ancho ajustable */
+  padding: 30px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* Sombra sutil */
+}
+
+
+
